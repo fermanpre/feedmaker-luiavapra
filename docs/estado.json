@@ -1,9 +1,9 @@
 {
- "generado": "2026-11-28T14:28:22+00:00",
- "llamadas_ia": 7,
+ "generado": "2026-11-29T14:30:54+00:00",
+ "llamadas_ia": 6,
  "sitios": [
   {
-   "actualizado": "2026-11-28T14:23:20+00:00",
+   "actualizado": "2026-11-29T14:26:01+00:00",
    "con_texto_completo": 53,
    "detalle": "con IA",
    "entradas": 61,
@@ -15,7 +15,7 @@
    "user_agent": "navegador"
   },
   {
-   "actualizado": "2026-11-28T14:23:31+00:00",
+   "actualizado": "2026-11-29T14:26:12+00:00",
    "con_texto_completo": 17,
    "detalle": "con IA",
    "entradas": 17,
@@ -27,7 +27,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:23:39+00:00",
+   "actualizado": "2026-11-29T14:26:20+00:00",
    "con_texto_completo": 12,
    "detalle": "con IA",
    "entradas": 12,
@@ -39,7 +39,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:23:49+00:00",
+   "actualizado": "2026-11-29T14:26:30+00:00",
    "con_texto_completo": 29,
    "detalle": "con IA",
    "entradas": 29,
@@ -51,7 +51,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:23:58+00:00",
+   "actualizado": "2026-11-29T14:26:39+00:00",
    "con_texto_completo": 8,
    "detalle": "con IA",
    "entradas": 8,
@@ -63,7 +63,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:24:07+00:00",
+   "actualizado": "2026-11-29T14:26:48+00:00",
    "con_texto_completo": 23,
    "detalle": "con IA",
    "entradas": 24,
@@ -75,7 +75,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:24:16+00:00",
+   "actualizado": "2026-11-29T14:26:57+00:00",
    "con_texto_completo": 9,
    "detalle": "con IA",
    "entradas": 9,
@@ -87,10 +87,10 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:24:25+00:00",
-   "con_texto_completo": 212,
+   "actualizado": "2026-11-29T14:27:07+00:00",
+   "con_texto_completo": 218,
    "detalle": "con IA",
-   "entradas": 213,
+   "entradas": 219,
    "estado": "ok",
    "feed_propio": "",
    "id": "share-google-j8rjlbcek9e8zppdm",
@@ -99,7 +99,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:24:36+00:00",
+   "actualizado": "2026-11-29T14:27:16+00:00",
    "detalle": "la web ya tiene feed: suscríbete a ese",
    "entradas": 0,
    "estado": "feed_propio",
@@ -110,7 +110,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:24:39+00:00",
+   "actualizado": "2026-11-29T14:27:19+00:00",
    "detalle": "la web ya tiene feed: suscríbete a ese",
    "entradas": 0,
    "estado": "feed_propio",
@@ -121,7 +121,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:24:40+00:00",
+   "actualizado": "2026-11-29T14:27:20+00:00",
    "con_texto_completo": 0,
    "detalle": "con IA",
    "entradas": 300,
@@ -134,7 +134,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:24:41+00:00",
+   "actualizado": "2026-11-29T14:27:22+00:00",
    "con_texto_completo": 0,
    "detalle": "con IA",
    "entradas": 300,
@@ -147,7 +147,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:24:43+00:00",
+   "actualizado": "2026-11-29T14:27:24+00:00",
    "con_texto_completo": 0,
    "detalle": "con IA",
    "entradas": 300,
@@ -160,7 +160,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:24:45+00:00",
+   "actualizado": "2026-11-29T14:27:26+00:00",
    "con_texto_completo": 0,
    "detalle": "con IA",
    "entradas": 300,
@@ -173,7 +173,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:24:47+00:00",
+   "actualizado": "2026-11-29T14:27:28+00:00",
    "con_texto_completo": 0,
    "detalle": "con IA",
    "entradas": 23,
@@ -186,7 +186,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:24:51+00:00",
+   "actualizado": "2026-11-29T14:27:31+00:00",
    "detalle": "la web ya tiene feed: suscríbete a ese",
    "entradas": 0,
    "estado": "feed_propio",
@@ -198,7 +198,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:24:52+00:00",
+   "actualizado": "2026-11-29T14:27:32+00:00",
    "detalle": "la web ya tiene feed: suscríbete a ese",
    "entradas": 0,
    "estado": "feed_propio",
@@ -210,10 +210,10 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:24:54+00:00",
+   "actualizado": "2026-11-29T14:27:34+00:00",
    "con_texto_completo": 0,
    "detalle": "con IA",
-   "entradas": 45,
+   "entradas": 48,
    "estado": "ok",
    "feed_propio": "",
    "id": "diariodesevilla-tag-baloncesto",
@@ -223,7 +223,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:28:21+00:00",
+   "actualizado": "2026-11-29T14:30:53+00:00",
    "combina": [
     "abc-deportes-sevilla",
     "abc-deportes-sevilla-pagina-1",
@@ -234,9 +234,9 @@
     "muchodeporte-baloncesto",
     "muchodeporte-caja87"
    ],
-   "con_texto_completo": 68,
+   "con_texto_completo": 65,
    "detalle": "combina 8 webs; filtro: caja 87, caja87, caja-87",
-   "entradas": 68,
+   "entradas": 65,
    "estado": "ok",
    "feed_propio": "",
    "filtro": [
@@ -250,10 +250,10 @@
    "version_url": 3
   },
   {
-   "actualizado": "2026-11-28T14:24:57+00:00",
-   "con_texto_completo": 34,
+   "actualizado": "2026-11-29T14:27:37+00:00",
+   "con_texto_completo": 35,
    "detalle": "con IA; listado por enlaces (las tarjetas no daban nada)",
-   "entradas": 41,
+   "entradas": 42,
    "estado": "ok",
    "feed_propio": "",
    "id": "realbetisbalompie-es-noticias-actualidad",
@@ -263,7 +263,7 @@
    "version_url": 3
   },
   {
-   "actualizado": "2026-11-28T14:25:08+00:00",
+   "actualizado": "2026-11-29T14:27:49+00:00",
    "detalle": "HTTP 403: la web rechaza la petición (suele ser un bloqueo a las conexiones automáticas desde servidores como los de GitHub)",
    "entradas": 22,
    "estado": "error",
@@ -275,7 +275,7 @@
    "user_agent": "navegador"
   },
   {
-   "actualizado": "2026-11-28T14:25:30+00:00",
+   "actualizado": "2026-11-29T14:28:12+00:00",
    "con_texto_completo": 15,
    "detalle": "con IA",
    "entradas": 15,
@@ -287,7 +287,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:25:32+00:00",
+   "actualizado": "2026-11-29T14:28:14+00:00",
    "con_texto_completo": 300,
    "detalle": "con IA",
    "entradas": 300,
@@ -299,7 +299,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:26:00+00:00",
+   "actualizado": "2026-11-29T14:28:36+00:00",
    "detalle": "HTTP 403: la web rechaza la petición (suele ser un bloqueo a las conexiones automáticas desde servidores como los de GitHub)",
    "entradas": 0,
    "estado": "error",
@@ -310,10 +310,10 @@
    "user_agent": "navegador"
   },
   {
-   "actualizado": "2026-11-28T14:26:22+00:00",
-   "con_texto_completo": 186,
+   "actualizado": "2026-11-29T14:28:58+00:00",
+   "con_texto_completo": 192,
    "detalle": "con IA",
-   "entradas": 187,
+   "entradas": 193,
    "estado": "ok",
    "feed_propio": "",
    "id": "share-google-g0mt08b29zovbvrf8",
@@ -322,7 +322,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:26:24+00:00",
+   "actualizado": "2026-11-29T14:28:59+00:00",
    "detalle": "robots.txt lo prohíbe",
    "entradas": 0,
    "estado": "error",
@@ -333,7 +333,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:26:45+00:00",
+   "actualizado": "2026-11-29T14:29:19+00:00",
    "detalle": "URLError: <urlopen error timed out>",
    "entradas": 0,
    "estado": "error",
@@ -344,7 +344,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:27:05+00:00",
+   "actualizado": "2026-11-29T14:29:39+00:00",
    "con_texto_completo": 54,
    "detalle": "con IA",
    "entradas": 54,
@@ -356,7 +356,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:27:14+00:00",
+   "actualizado": "2026-11-29T14:29:45+00:00",
    "detalle": "el modelo no reconoce ningún listado de artículos (el respaldo por enlaces no encuentra fechas: no parecen artículos)",
    "entradas": 0,
    "estado": "error",
@@ -367,7 +367,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:27:41+00:00",
+   "actualizado": "2026-11-29T14:30:14+00:00",
    "detalle": "robots.txt lo prohíbe",
    "entradas": 0,
    "estado": "error",
@@ -378,7 +378,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:27:41+00:00",
+   "actualizado": "2026-11-29T14:30:14+00:00",
    "detalle": "sin listado de artículos reconocible (¿página con JavaScript?)",
    "entradas": 0,
    "estado": "error",
@@ -389,7 +389,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:27:49+00:00",
+   "actualizado": "2026-11-29T14:30:22+00:00",
    "con_texto_completo": 13,
    "detalle": "con IA",
    "entradas": 13,
@@ -401,7 +401,7 @@
    "user_agent": "navegador"
   },
   {
-   "actualizado": "2026-11-28T14:28:01+00:00",
+   "actualizado": "2026-11-29T14:30:33+00:00",
    "con_texto_completo": 6,
    "detalle": "con IA",
    "entradas": 10,
@@ -413,7 +413,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-11-28T14:28:10+00:00",
+   "actualizado": "2026-11-29T14:30:42+00:00",
    "detalle": "sin listado de artículos reconocible (¿página con JavaScript?)",
    "entradas": 0,
    "estado": "error",
