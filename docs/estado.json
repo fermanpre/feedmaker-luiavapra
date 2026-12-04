@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-03T05:26:03+00:00",
+ "generado": "2026-12-04T06:17:01+00:00",
  "llamadas_ia": 0,
  "sitios": [
   {
-   "actualizado": "2026-12-03T05:22:08+00:00",
+   "actualizado": "2026-12-04T06:12:52+00:00",
    "con_texto_completo": 53,
    "detalle": "con IA",
    "entradas": 61,
@@ -15,7 +15,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:22:18+00:00",
+   "actualizado": "2026-12-04T06:13:02+00:00",
    "con_texto_completo": 17,
    "detalle": "con IA",
    "entradas": 17,
@@ -27,8 +27,8 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:22:26+00:00",
-   "detalle": "error interno: AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CheEScLvJ4phs1kzKhyvv'}",
+   "actualizado": "2026-12-04T06:13:10+00:00",
+   "detalle": "error interno: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChgC7uuMpQcutvyjNGP92, path: /v1/messages, type: authentication_error)",
    "entradas": 12,
    "estado": "error",
    "feed_anterior": "2026-12-02T00:05:20+00:00",
@@ -39,8 +39,8 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:22:35+00:00",
-   "detalle": "error interno: AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CheETJFmvAByaysqzjF5y'}",
+   "actualizado": "2026-12-04T06:13:19+00:00",
+   "detalle": "error interno: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChgC8bsvG7z1yobwhEnV3, path: /v1/messages, type: authentication_error)",
    "entradas": 29,
    "estado": "error",
    "feed_anterior": "2026-12-02T00:05:29+00:00",
@@ -51,7 +51,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:22:45+00:00",
+   "actualizado": "2026-12-04T06:13:29+00:00",
    "con_texto_completo": 8,
    "detalle": "con IA",
    "entradas": 8,
@@ -63,7 +63,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:22:54+00:00",
+   "actualizado": "2026-12-04T06:13:38+00:00",
    "detalle": "robots.txt lo prohíbe",
    "entradas": 24,
    "estado": "error",
@@ -75,8 +75,8 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:22:54+00:00",
-   "detalle": "error interno: AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CheEUhEud6WyjZyoprh2g'}",
+   "actualizado": "2026-12-04T06:13:38+00:00",
+   "detalle": "error interno: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChgC9zunttAwptqyuwSeG, path: /v1/messages, type: authentication_error)",
    "entradas": 9,
    "estado": "error",
    "feed_anterior": "2026-12-02T00:05:56+00:00",
@@ -87,8 +87,8 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:23:04+00:00",
-   "detalle": "error interno: AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CheEUu2LAfvrwHPMcN8RZ'}",
+   "actualizado": "2026-12-04T06:13:48+00:00",
+   "detalle": "error interno: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChgCADoRtXe3yYqVgeb3Q, path: /v1/messages, type: authentication_error)",
    "entradas": 221,
    "estado": "error",
    "feed_anterior": "2026-11-29T19:57:04+00:00",
@@ -99,7 +99,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:23:06+00:00",
+   "actualizado": "2026-12-04T06:13:51+00:00",
    "detalle": "la web ya tiene feed: suscríbete a ese",
    "entradas": 0,
    "estado": "feed_propio",
@@ -110,7 +110,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:23:09+00:00",
+   "actualizado": "2026-12-04T06:13:53+00:00",
    "detalle": "la web ya tiene feed: suscríbete a ese",
    "entradas": 0,
    "estado": "feed_propio",
@@ -121,7 +121,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:23:11+00:00",
+   "actualizado": "2026-12-04T06:13:54+00:00",
    "con_texto_completo": 0,
    "detalle": "con IA",
    "entradas": 300,
@@ -134,7 +134,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:23:12+00:00",
+   "actualizado": "2026-12-04T06:13:56+00:00",
    "con_texto_completo": 0,
    "detalle": "con IA",
    "entradas": 300,
@@ -147,7 +147,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:23:14+00:00",
+   "actualizado": "2026-12-04T06:13:58+00:00",
    "con_texto_completo": 0,
    "detalle": "con IA",
    "entradas": 300,
@@ -160,7 +160,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:23:16+00:00",
+   "actualizado": "2026-12-04T06:14:00+00:00",
    "con_texto_completo": 0,
    "detalle": "con IA",
    "entradas": 300,
@@ -173,7 +173,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:23:18+00:00",
+   "actualizado": "2026-12-04T06:14:02+00:00",
    "con_texto_completo": 0,
    "detalle": "con IA",
    "entradas": 23,
@@ -186,7 +186,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:23:21+00:00",
+   "actualizado": "2026-12-04T06:14:05+00:00",
    "detalle": "la web ya tiene feed: suscríbete a ese",
    "entradas": 0,
    "estado": "feed_propio",
@@ -198,7 +198,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:23:22+00:00",
+   "actualizado": "2026-12-04T06:14:06+00:00",
    "detalle": "la web ya tiene feed: suscríbete a ese",
    "entradas": 0,
    "estado": "feed_propio",
@@ -210,7 +210,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:23:24+00:00",
+   "actualizado": "2026-12-04T06:14:08+00:00",
    "con_texto_completo": 0,
    "detalle": "con IA",
    "entradas": 48,
@@ -223,7 +223,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:26:02+00:00",
+   "actualizado": "2026-12-04T06:17:00+00:00",
    "combina": [
     "abc-deportes-sevilla",
     "abc-deportes-sevilla-pagina-1",
@@ -250,8 +250,8 @@
    "version_url": 3
   },
   {
-   "actualizado": "2026-12-03T05:23:28+00:00",
-   "detalle": "error interno: AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CheEXDHjx37PZAhfymvLr'}",
+   "actualizado": "2026-12-04T06:14:11+00:00",
+   "detalle": "error interno: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChgCCRsmByvwc9d36XhXm, path: /v1/messages, type: authentication_error)",
    "entradas": 43,
    "estado": "error",
    "feed_anterior": "2026-11-29T19:57:35+00:00",
@@ -263,8 +263,8 @@
    "version_url": 3
   },
   {
-   "actualizado": "2026-12-03T05:23:38+00:00",
-   "detalle": "error interno: AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CheEXs1d4cCfHymBxdpAV'}",
+   "actualizado": "2026-12-04T06:14:21+00:00",
+   "detalle": "HTTP 403: la web rechaza la petición (suele ser un bloqueo a las conexiones automáticas desde servidores como los de GitHub)",
    "entradas": 22,
    "estado": "error",
    "feed_anterior": "2026-11-26T15:32:00+00:00",
@@ -272,11 +272,11 @@
    "id": "bruegel-org-publications-analyses",
    "nombre": "www.bruegel.org/publications/analyses",
    "url": "https://www.bruegel.org/publications/analyses",
-   "user_agent": "feedmaker"
+   "user_agent": "navegador"
   },
   {
-   "actualizado": "2026-12-03T05:23:47+00:00",
-   "detalle": "error interno: AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CheEY57dVWo67hDdqqAuK'}",
+   "actualizado": "2026-12-04T06:14:43+00:00",
+   "detalle": "error interno: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChgCEF4CkqviarYRqmdNt, path: /v1/messages, type: authentication_error)",
    "entradas": 15,
    "estado": "error",
    "feed_anterior": "2026-11-29T19:57:59+00:00",
@@ -287,8 +287,8 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:23:49+00:00",
-   "detalle": "error interno: AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CheEYjQ1HJruDZ4fdujkn'}",
+   "actualizado": "2026-12-04T06:14:45+00:00",
+   "detalle": "error interno: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChgCEvAvMwsofuVxPnmyJ, path: /v1/messages, type: authentication_error)",
    "entradas": 300,
    "estado": "error",
    "feed_anterior": "2026-11-29T19:58:13+00:00",
@@ -299,7 +299,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:23:58+00:00",
+   "actualizado": "2026-12-04T06:14:54+00:00",
    "detalle": "HTTP 403: la web rechaza la petición (suele ser un bloqueo a las conexiones automáticas desde servidores como los de GitHub)",
    "entradas": 0,
    "estado": "error",
@@ -310,8 +310,8 @@
    "user_agent": "navegador"
   },
   {
-   "actualizado": "2026-12-03T05:24:20+00:00",
-   "detalle": "error interno: AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CheEaQ4iVqa658fqfWL5c'}",
+   "actualizado": "2026-12-04T06:15:17+00:00",
+   "detalle": "error interno: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChgCGgqY7gpovYmFWVLni, path: /v1/messages, type: authentication_error)",
    "entradas": 195,
    "estado": "error",
    "feed_anterior": "2026-11-29T19:58:36+00:00",
@@ -322,7 +322,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:24:21+00:00",
+   "actualizado": "2026-12-04T06:15:18+00:00",
    "detalle": "robots.txt lo prohíbe",
    "entradas": 0,
    "estado": "error",
@@ -333,7 +333,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:24:41+00:00",
+   "actualizado": "2026-12-04T06:15:38+00:00",
    "detalle": "URLError: <urlopen error timed out>",
    "entradas": 0,
    "estado": "error",
@@ -344,11 +344,11 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:25:01+00:00",
-   "con_texto_completo": 54,
-   "detalle": "con IA",
+   "actualizado": "2026-12-04T06:15:59+00:00",
+   "detalle": "error interno: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChgCKxdtYtADZRb1oAtxr, path: /v1/messages, type: authentication_error)",
    "entradas": 54,
-   "estado": "ok",
+   "estado": "error",
+   "feed_anterior": "2026-12-03T05:25:05+00:00",
    "feed_propio": "",
    "id": "share-google-fggrqslrumr5hmcl0",
    "nombre": "share.google/FggrqslrUmR5hMCL0",
@@ -356,8 +356,8 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:25:05+00:00",
-   "detalle": "error interno: AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CheEeDjxYTFv9SgPw9Y3j'}",
+   "actualizado": "2026-12-04T06:16:03+00:00",
+   "detalle": "error interno: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChgCLWnfav4d4VAVSvq7E, path: /v1/messages, type: authentication_error)",
    "entradas": 0,
    "estado": "error",
    "feed_propio": "",
@@ -367,7 +367,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:25:13+00:00",
+   "actualizado": "2026-12-04T06:16:10+00:00",
    "detalle": "robots.txt lo prohíbe",
    "entradas": 0,
    "estado": "error",
@@ -378,7 +378,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:25:13+00:00",
+   "actualizado": "2026-12-04T06:16:10+00:00",
    "detalle": "sin listado de artículos reconocible (¿página con JavaScript?)",
    "entradas": 0,
    "estado": "error",
@@ -389,7 +389,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:25:21+00:00",
+   "actualizado": "2026-12-04T06:16:18+00:00",
    "con_texto_completo": 13,
    "detalle": "con IA",
    "entradas": 13,
@@ -401,7 +401,7 @@
    "user_agent": "navegador"
   },
   {
-   "actualizado": "2026-12-03T05:25:32+00:00",
+   "actualizado": "2026-12-04T06:16:29+00:00",
    "con_texto_completo": 6,
    "detalle": "con IA",
    "entradas": 10,
@@ -413,7 +413,7 @@
    "user_agent": "feedmaker"
   },
   {
-   "actualizado": "2026-12-03T05:25:41+00:00",
+   "actualizado": "2026-12-04T06:16:38+00:00",
    "detalle": "sin listado de artículos reconocible (¿página con JavaScript?)",
    "entradas": 0,
    "estado": "error",
@@ -424,8 +424,8 @@
    "user_agent": "navegador"
   },
   {
-   "actualizado": "2026-12-03T05:25:52+00:00",
-   "detalle": "error interno: AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CheEhpGCkvyH7drNrdE76'}",
+   "actualizado": "2026-12-04T06:16:49+00:00",
+   "detalle": "error interno: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChgCQBzgMvrhu9h64PZmE, path: /v1/messages, type: authentication_error)",
    "entradas": 18,
    "estado": "error",
    "feed_anterior": "2026-11-29T20:01:02+00:00",
