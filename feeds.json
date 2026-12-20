@@ -262,5 +262,11 @@
     "nombre": "www.google.es/alerts/feeds/17216304913773995471/6376558178275800876",
     "url": "https://www.google.es/alerts/feeds/17216304913773995471/6376558178275800876",
     "texto_completo": true
+  },
+  {
+    "id": "polarsteps-com-alvaroimprocycling",
+    "nombre": "www.polarsteps.com/AlvaroImprocycling",
+    "url": "https://www.polarsteps.com/AlvaroImprocycling",
+    "texto_completo": true
   }
 ]
